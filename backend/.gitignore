@@ -1,6 +1,8 @@
-# Python
-backend/venv/
+# Python virtual environments
 venv/
+backend/venv/
+
+# Python cache
 __pycache__/
 *.pyc
 
@@ -11,10 +13,10 @@ frontend/dist/
 # Database
 candidate.db
 
-# Uploads
+# Uploaded files
 uploads/
 
-# Environment
+# Environment variables
 .env
 
 # VS Code
